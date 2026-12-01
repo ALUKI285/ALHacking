@@ -1,15 +1,15 @@
 clear
 mkdir Tools
-clear 
+clear  
 echo -e '\033[31;40;1m 
   █████╗ ██╗             ████████╗ ██████╗  ██████╗ ██╗
  ██╔══██╗██║             ╚══██╔══╝██╔═══██╗██╔═══██╗██║
  ███████║██║     ███████╗   ██║   ██║   ██║██║   ██║██║
  ██╔══██║██║     ╚══════╝   ██║   ██║   ██║██║   ██║██║
- ██║  ██║███████╗           ██║   ╚██████╔╝╚██████╔╝███████╗
+ ██║  ██║███████╗           ██║   ╚██████╔╝╚██████╔╝███████╗  https://static.klipy.com/ii/39f2394ae36df6e199be9eb7c9fa1012/25/44/P20hPusy.gif
  ╚═╝  ╚═╝╚══════╝           ╚═╝    ╚═════╝  ╚═════╝ ╚══════╝ v4
-  Coded by 4lbH4cker
-  github: https://github.com/4lbH4cker
+  Coded by HACKER ALUKI
+  github: https://github.com/HECKER-ALUKI
 \033[33;4mVersion:\033[0m 4            \033[33;4mCTRL+C:\033[0m exit          \033[33;4mAuthor:\033[0m 4lbH4cker
 
 \e[37m[1]\e[36m Kërkesat & Përditësimi        \e[37m[2]\e[36m Phishing Tool				
@@ -20,7 +20,7 @@ echo -e '\033[31;40;1m
 \e[37m[11]\e[36m HackerPro                    \e[37m[12]\e[36m RED_HAWK
 \e[37m[13]\e[36m VirusCrafter                 \e[37m[14]\e[36m Info-Site
 \e[37m[15]\e[36m BadMod	                  \e[37m[16]\e[36m Facebash
-\e[37m[17]\e[36m DARKARMY                     \e[37m[18]\e[36m AUTO-IP-CHANGER
+\e[37m[17]\e[36m TOOLS-ALUKI                     \e[37m[18]\e[36m AUTO-IP-CHANGER
 
 '
 
@@ -220,10 +220,10 @@ pkg install git
 pkg install python2
 apt install git
 apt install python2
-git clone https://github.com/D4RK-4RMY/DARKARMY
-cd DARKARMY
-chmod +x darkarmy.py
-python2 darkarmy.py
+git clone https://github.com/ALUKI-HACKER/TOLLS-ALUKI
+cd TOOLS-ALUKI
+chmod +x tools-aluki.py
+python2 TOOLS-ALUKI.py
 
 elif [[ $islem == 18 || $islem == 018 ]]; then
 clear
@@ -245,5 +245,5 @@ else
         echo -e '\033[36;40;1m Keni futur kodin e gabuar'	
 	sleep 1
 	clear 
-	bash alhack.sh
+	bash TOOLS-ALUKI.sh
 fi
